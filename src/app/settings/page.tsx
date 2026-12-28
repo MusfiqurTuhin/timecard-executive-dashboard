@@ -104,7 +104,7 @@ export default function SettingsPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 items-end bg-muted/20 p-4 rounded-lg border">
             <div className="space-y-2">
               <Label>Department</Label>
-              <Select value={departmentName} onValueChange={setDepartmentName}>
+              <Select value={departmentName} onValueChange={(value) => setDepartmentName(value ?? "")}>
                 <SelectTrigger>
                   <SelectValue placeholder="Department" />
                 </SelectTrigger>
